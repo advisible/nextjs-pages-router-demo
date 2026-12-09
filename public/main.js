@@ -1,6 +1,6 @@
 (() => {
-    const el = document.createElement('SCRIPT');
-    el.setAttribute('src', 'https://cdn.advisible.com/adk-1.20.16.js');
+    const el = document.createElement('SCRIPT')
+    el.setAttribute('src', 'https://cdn.advisible.com/adk-1.24.0.js')
     document.head.appendChild(el)
 
     adk.cmd.push(() => {
@@ -15,7 +15,6 @@
                 .params({
                     text: 'I reload'
                 }))
-            .apply()
             .init(/* your publisher id */)
     })
 })()
