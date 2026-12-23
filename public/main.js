@@ -1,6 +1,6 @@
 (() => {
     const el = document.createElement('SCRIPT')
-    el.setAttribute('src', 'https://cdn.advisible.com/adk-1.24.0.js')
+    el.setAttribute('src', 'https://cdn.advisible.com/adk-1.24.1.js')
     document.head.appendChild(el)
 
     adk.cmd.push(() => {
